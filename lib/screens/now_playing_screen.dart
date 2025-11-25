@@ -83,13 +83,16 @@ class _NowPlayingScreenState extends State<NowPlayingScreen> {
         track.duration.inSeconds == 0 ? 0.0 : _position.inSeconds / track.duration.inSeconds;
 
     return Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [Color(0xFF020818), Color(0xFF0B102A)],
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-        ),
+      decoration: BoxDecoration(
+        image: DecorationImage(
+          image: AssetImage("assets/images/UI_image.jpg"),
+          fit: BoxFit.cover,
+          colorFilter: ColorFilter.mode(
+           Colors.black.withOpacity(0.45),  // darken for readability
+           BlendMode.darken,
       ),
+    ),
+  ),
       child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),

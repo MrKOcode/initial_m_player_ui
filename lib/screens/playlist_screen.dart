@@ -8,13 +8,19 @@ class PlaylistScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [Color(0xFF020818), Color(0xFF0B102A)],
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-        ),
+      decoration: BoxDecoration(
+        image: DecorationImage(
+          image: AssetImage("assets/images/UI_image.jpg"),
+          fit: BoxFit.cover,
+          colorFilter: ColorFilter.mode(
+           Colors.black.withOpacity(0.45),  // darken for readability
+           BlendMode.darken,
+      ), 
+    ),
       ),
+      
+      
+
       child: SafeArea(
         child: Column(
           children: [
